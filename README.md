@@ -64,6 +64,13 @@ Vizo is my freelance studio: I build **websites, web apps, explainer videos and 
 
 ---
 
+### 🤖 Engineering projects (team)
+
+- **[UVC Disinfecting Robot](https://github.com/OmarAtefThabet/UVC_Disinfecting_Robot)** (2021): autonomous UV-C disinfecting robot using SLAM (RTAB-Map) in ROS with a Kinect, path planning with obstacle avoidance and human detection, running on a Jetson Nano with an Arduino Mega motor controller. `ROS` `SLAM` `Jetson Nano` `Arduino` `Python` `C++`
+- **[AUTOSAR CAN Network](https://github.com/OmarAtefThabet/Autosar)** (2022): three Tiva C ECUs talking over a CAN bus, with periodic state-machine tasks and DIO/PORT drivers written to the AUTOSAR standard. `Embedded C` `CAN` `AUTOSAR` `Tiva C`
+
+---
+
 ### 🛠️ Skills
 
 **Web:** TypeScript · React · Next.js · Node.js · Express · Three.js · HTML · CSS · REST APIs · Socket.IO · WebRTC · Firebase · Supabase · SQLite · Git
