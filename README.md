@@ -31,7 +31,7 @@ A Qatari-themed learning platform that makes studying feel like a game, covering
 #### 🎬 [Vizo](https://portfolio-site-maths20.vercel.app) · [code](https://github.com/omartarek99/portfolio-sites)
 *Freelance web developer · Nov 2026 – present*
 
-The public website for Vizo, a small business that designs websites and makes AI videos.
+Vizo is my freelance studio: I build **websites, web apps, explainer videos and presentations** for clients. I also built Vizo's own website to showcase these services:
 
 - Bilingual (English / Arabic) Next.js site with light and dark modes: Home, Services with recent work, About and legal pages
 - About 10 live demo websites, each built from a shared library of reusable page sections
