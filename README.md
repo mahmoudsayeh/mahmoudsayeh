@@ -28,6 +28,19 @@ A Qatari-themed learning platform that makes studying feel like a game, covering
 
 `TypeScript` `React` `Vite` `Three.js` `Framer Motion` `Node.js` `Express` `SQLite` `Firebase` `Supabase` `Vercel` `Render`
 
+#### 🎬 [Vizo](https://portfolio-site-maths20.vercel.app) · [code](https://github.com/omartarek99/portfolio-sites)
+*Freelance web developer · Nov 2026 – present*
+
+The public website for Vizo, a small business that designs websites and makes AI videos.
+
+- Bilingual (English / Arabic) Next.js site with light and dark modes: Home, Services with recent work, About and legal pages
+- About 10 live demo websites, each built from a shared library of reusable page sections
+- Enquiry form that sends requests straight to WhatsApp, with client file uploads stored on Vercel Blob
+- Client portal: clients register and follow their projects on a milestone board (To do, Doing, Review, Done) with an updates thread; admin role for Vizo
+- Hosted on Vercel with visit analytics
+
+`Next.js` `React` `TypeScript` `Vercel` `Vercel Blob`
+
 #### 🏆 [Student Points](https://github.com/mahmoudsayeh/Student_Points) · [live demo](https://student-points.netlify.app/)
 *Classroom points and leaderboard app for Ministry of Education schools*
 
@@ -53,7 +66,7 @@ A Qatari-themed learning platform that makes studying feel like a game, covering
 
 ### 🛠️ Skills
 
-**Web:** TypeScript · React · Node.js · Express · Three.js · HTML · CSS · REST APIs · Socket.IO · WebRTC · Firebase · Supabase · SQLite · Git
+**Web:** TypeScript · React · Next.js · Node.js · Express · Three.js · HTML · CSS · REST APIs · Socket.IO · WebRTC · Firebase · Supabase · SQLite · Git
 
 **Engineering background:** C · C++ · Python · Embedded C · RTOS · ROS · Arduino · ESP32 · Raspberry Pi · PCB design · MATLAB
 
